@@ -1,4 +1,4 @@
-#Veebimajutuses olemasolev Let's Encrypt SSL turvasertifikaat on tasuta lisatav ja HTTPS on automaatselt majutust võttes lehel olemas. 
+# Veebimajutuses olemasolev Let's Encrypt SSL turvasertifikaat on tasuta lisatav ja HTTPS on automaatselt majutust võttes lehel olemas. 
 
 SSL sertifikaat:
 
@@ -18,4 +18,29 @@ Plugin Contact Form 7 ning reCAPTCHA.
 ***
 # Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
 Veebilehel on paigaldatud WordPress Social Share, Social Login and Social Comments Plugin – Super Socializer
+
+***
+
+# Saidile on lisatud Google Analytics või alternatiiv.
+![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/google%20analyrics.png)
+
+***
+# Saidil on töötav otsing. Add search to menu
+![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/search.png)
+
+***
+# Saidil on saidikaart XML kujul (ingl sitemap).
+https://martinkasak.ee/sitemap.xml
+
+***
+# Varundamine väljaspool serverit
+_UpdraftPlus Backup _ Plugin võimaldab teha väljaspool serverit varundamist. Hetkel on tehtud varundamine GoogleDrive.
+
+![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/backup.png)
+
+***
+ 
+
+
+
 
