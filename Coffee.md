@@ -1,4 +1,4 @@
-# 01) Veebimajutuses olemasolev Let's Encrypt SSL turvasertifikaat on tasuta lisatav ja HTTPS on automaatselt majutust võttes lehel olemas. 
+#Veebimajutuses olemasolev Let's Encrypt SSL turvasertifikaat on tasuta lisatav ja HTTPS on automaatselt majutust võttes lehel olemas. 
 
 SSL sertifikaat:
 
