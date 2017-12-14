@@ -18,7 +18,7 @@ Plugin Contact Form 7 ning reCAPTCHA.
 ***
 # Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
 Veebilehel on paigaldatud WordPress Social Share, Social Login and Social Comments Plugin – Super Socializer
-
+![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/Comment.png)
 ***
 
 # Saidile on lisatud Google Analytics või alternatiiv.
