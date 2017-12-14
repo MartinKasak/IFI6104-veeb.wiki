@@ -1,4 +1,4 @@
-Veebimajutuses olemasolev Let's Encrypt SSL turvasertifikaat on tasuta lisatav ja HTTPS on automaatselt majutust võttes lehel olemas. 
+# 01) Veebimajutuses olemasolev Let's Encrypt SSL turvasertifikaat on tasuta lisatav ja HTTPS on automaatselt majutust võttes lehel olemas. 
 
 SSL sertifikaat:
 
@@ -10,5 +10,6 @@ HTTPS:
 
 ![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/Pilt2.png)
 
+***
 
 
