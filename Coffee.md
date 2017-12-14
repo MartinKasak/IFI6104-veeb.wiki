@@ -51,8 +51,7 @@ _UpdraftPlus Backup _ Plugin võimaldab teha väljaspool serverit varundamist. H
 ![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/13.png)
 
 ***
-# Saidil on töötav RSS viide.
-Saidil on WP Aggregator plugin lisatud
+
 ***
 
 
