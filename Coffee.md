@@ -11,5 +11,8 @@ HTTPS:
 ![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/Pilt2.png)
 
 ***
+# Saidil on olemas kontaktivorm, millel on spämmitõrje. 
+Plugin Contact Form 7 ning reCAPTCHA.
+![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/reCap.png)
 
 
