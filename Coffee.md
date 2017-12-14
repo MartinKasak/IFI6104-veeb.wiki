@@ -39,7 +39,16 @@ _UpdraftPlus Backup _ Plugin võimaldab teha väljaspool serverit varundamist. H
 ![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/backup.png)
 
 ***
- 
+ # Favicon
+![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/icon.png)
+***
+Lisatud ilus ja huvitav 404
+![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/13.png)
+
+***
+
+
+
 
 
 
