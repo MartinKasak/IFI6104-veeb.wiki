@@ -46,6 +46,9 @@ Lisatud ilus ja huvitav 404
 ![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/13.png)
 
 ***
+# Saidil on töötav RSS viide.
+Saidil on WP Aggregator plugin lisatud
+***
 
 
 
