@@ -27,7 +27,7 @@ Veebilehel on paigaldatud WordPress Social Share, Social Login and Social Commen
 ***
 # Saidil on töötav otsing. Add search to menu
 ![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/search.png)
-
+![](https://github.com/MartinKasak/IFI6104-veeb/blob/master/Picture/search%20arabica.png)
 ***
 # Saidil on saidikaart XML kujul (ingl sitemap).
 https://martinkasak.ee/sitemap.xml
